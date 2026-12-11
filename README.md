@@ -32,55 +32,52 @@ This tutorial outlines the implementation of on-premises Active Directory within
 <h2>Deployment and Configuration Steps</h2>
 
 <p>
-Setup Domain Controller & Client-1 in Azure
-Domain Controller Setup
-Create a Resource Group
-Create a Virtual Network and Subnet
-Create the Domain Controller VM (Windows Server 2022) named “DC-1”
-Username: labuser
-Password: Cyberlab123!
-After VM is created, set Domain Controller’s NIC Private IP address to be static
-Log into the VM and disable the Windows Firewall (for testing connectivity)
+<p>Setup Domain Controller & Client-1 in Azure
+<p>Domain Controller Setup
+<p>Create a Resource Group
+<p>Create a Virtual Network and Subnet
+<p>Create the Domain Controller VM (Windows Server 2022) named “DC-1”
+<p>Fill in user credentials
+<p>After VM is created, set Domain Controller’s NIC Private IP address to be static
+<p>Log into the VM and disable the Windows Firewall (for testing connectivity)
 
-Client-1 Setup
-Create the Client VM (Windows 10) named “Client-1”
-Username: labuser
-Password: Cyberlab123!
-Attach it to the same region and Virtual Network as DC-1
-After VM is created, set Client-1’s DNS settings to DC-1’s Private IP address
-From the Azure Portal, restart Client-1
-Login to Client-1
-Attempt to ping DC-1’s private IP address
-Ensure the ping succeeded
-From Client-1, open PowerShell and run ipconfig /all
-The output for the DNS settings should show DC-1’s private IP Address
+<p>Client-1 Setup
+<p>Create the Client VM (Windows 10) named “Client-1”
+<p>Fill in user's credentials
+<p>Attach it to the same region and Virtual Network as DC-1
+<p>After VM is created, set Client-1’s DNS settings to DC-1’s Private IP address
+<p>From the Azure Portal, restart Client-1
+<p>Login to Client-1
+<p>Attempt to ping DC-1’s private IP address
+<p>Ensure the ping succeeded
+<p>From Client-1, open PowerShell and run ipconfig /all
+<p>The output for the DNS settings should show DC-1’s private IP Address
 
 </p>
 <br />
 
-<p>
-Install Active Directory
-Login to DC-1 and install Active Directory Domain Services
-Promote as a DC: Setup a new forest as mydomain.com (can be anything, just remember what it is)
-Restart and then log back into DC-1 as user: mydomain.com\labuser
+<p>Install Active Directory
+<p>Login to DC-1 and install Active Directory Domain Services
+<p>Promote as a DC: Setup a new forest as mydomain.com (can be anything, just remember what it is)
+<p>Restart and then log back into DC-1 as user: mydomain.com\labuser
 
-Create a Domain Admin user within the domain
+<p>Create a Domain Admin user within the domain
 —
-In Active Directory Users and Computers (ADUC), create an Organizational Unit (OU) called “_EMPLOYEES”
-Create a new OU named “_ADMINS”
-Create a new employee named “Jane Doe” (same password) with the username of “jane_admin” / Cyberlab123!
-Add jane_admin to the “Domain Admins” Security Group
-Log out / close the connection to DC-1 and log back in as “mydomain.com\jane_admin”
-User jane_admin as your admin account from now on
+<p>In Active Directory Users and Computers (ADUC), create an Organizational Unit (OU) called “_EMPLOYEES”
+<p>Create a new OU named “_ADMINS”
+<p>Create a new employee named “Jane Doe” (same password) with the username of “jane_admin” / Cyberlab123!
+<p>Add jane_admin to the “Domain Admins” Security Group
+<p>Log out / close the connection to DC-1 and log back in as “mydomain.com\jane_admin”
+<p>User jane_admin as your admin account from now on
 
 
-Join Client-1 to your domain (mydomain.com)
+<p>Join Client-1 to your domain (mydomain.com)
 —
-From the Azure Portal, set Client-1’s DNS settings to the DC’s Private IP address (Already done)
-From the Azure Portal, restart Client-1 (Already done)
-Login to Client-1 as the original local admin (labuser) and join it to the domain (computer will restart)
-Login to the Domain Controller and verify Client-1 shows up in ADUC
-Create a new OU named “_CLIENTS” and drag Client-1 into there
+<p>From the Azure Portal, set Client-1’s DNS settings to the DC’s Private IP address (Already done)
+<p>From the Azure Portal, restart Client-1 (Already done)
+<p>Login to Client-1 as the original local admin (labuser) and join it to the domain (computer will restart)
+<p>Login to the Domain Controller and verify Client-1 shows up in ADUC
+<p>Create a new OU named “_CLIENTS” and drag Client-1 into there
 
 </p>
 <br />
