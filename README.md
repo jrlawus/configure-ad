@@ -31,26 +31,26 @@ This tutorial outlines the implementation of enabling & unlocking accounts and r
 
 <h2>Deployment and Configuration Steps</h2>
 
-Dealing with Account Lockouts
-Get logged into dc-1
-Pick a random user account you created previously
-Attempt to log in with it 10 times with a bad password
+<p>Dealing with Account Lockouts
+<p>Get logged into dc-1
+<p>Pick a random user account you created previously
+<p>Attempt to log in with it 10 times with a bad password
 
-Configure Group Policy to Lockout the account after 5 attempts:
+<p>Configure Group Policy to Lockout the account after 5 attempts:
 How To Configure Account Lockout Threshold in Group Policy
 
-Attempt to log in with it 6 times with a bad password
+<p>Attempt to log in with it 6 times with a bad password
 
-Observe that the account has been locked out within Active Directory
-Unlock the account
-Reset the password
-Attempt to login with it
+<p>Observe that the account has been locked out within Active Directory
+<p>Unlock the account
+<p>Reset the password
+<p>Attempt to login with it
 
-Enabling and Disabling Accounts
-Disable the same account in Active Directory
-Attempt to login with it, observe the error message
-Re-enable the account and attempt to login with it.
+<p>Enabling and Disabling Accounts
+<p>Disable the same account in Active Directory
+<p>Attempt to login with it, observe the error message
+<p>Re-enable the account and attempt to login with it.
 
-Observing Logs
-Observe the logs in the Domain Controller
-Observe the logs on the client Machine
+<p>Observing Logs
+<p>Observe the logs in the Domain Controller
+<p>Observe the logs on the client Machine
