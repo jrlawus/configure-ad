@@ -86,27 +86,22 @@ Create a new OU named “_CLIENTS” and drag Client-1 into there
 <br />
 
 <p>
-Setup Remote Desktop for non-admin users on Client-1
-Log into Client-1 as mydomain.com\jane_admin
-Open system properties
-Click “Remote Desktop”
-Allow “domain users” access to remote desktop
-You can now log into Client-1 as a normal, non-administrative user now
-Normally you’d want to do this with Group Policy that allows you to change MANY systems at once (maybe a future lab)
+<p>Setup Remote Desktop for non-admin users on Client-1
+<p>Log into Client-1 as mydomain.com\jane_admin
+<p>Open system properties
+<p>Click “Remote Desktop”
+<p>Allow “domain users” access to remote desktop
+<p>You can now log into Client-1 as a normal, non-administrative user now
+<p>Normally you’d want to do this with Group Policy that allows you to change MANY systems at once (maybe a future lab)
 
 
-Create a bunch of additional users and attempt to log into client-1 with one of the users
+<p>Create a bunch of additional users and attempt to log into client-1 with one of the users
 —
-Login to DC-1 as jane_admin
-Open PowerShell_ise as an administrator
-Create a new File and paste the contents of the script into it
-Run the script and observe the accounts being created
-When finished, open ADUC and observe the accounts in the appropriate OU　(_EMPLOYEES)
+<p>Login to DC-1 as jane_admin
+<p>Open PowerShell_ise as an administrator
+<p>Create a new File and paste the contents of the script into it
+<p>Run the script and observe the accounts being created
+<p>When finished, open ADUC and observe the accounts in the appropriate OU　(_EMPLOYEES)
 attempt to log into Client-1 with one of the accounts (take note of the password in the script)
-</p>
-<br />
-
-<p>
-Dealing with Account Lockouts
 </p>
 <br />
